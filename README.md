@@ -38,7 +38,8 @@ affichés sont des exemples de démonstration, pas le résultat d'un vrai contr�
 Aucun ZIP installable n'est encore publié. Le module s'installe depuis les sources, avec un accès aux fichiers du
 serveur Dolibarr.
 
-1. Téléchargez ce dépôt et copiez son dossier [`facturxverify`](facturxverify/) dans `htdocs/custom/` de Dolibarr.
+1. Téléchargez ce dépôt (bouton **Code**, puis **Download ZIP**) et décompressez-le. Copiez seulement son dossier
+   [`facturxverify`](facturxverify/) dans `htdocs/custom/` de Dolibarr, pas le dossier `dolibarr-verifier-main` entier.
 2. Vérifiez que le fichier `htdocs/custom/facturxverify/tab.php` existe.
 3. Activez **Vérification facture électronique (FacturX API)** dans la liste des modules.
 4. Ouvrez sa configuration et collez votre clé :
@@ -111,7 +112,8 @@ are demonstration samples, not the result of a real check.</sub>
 
 No installable ZIP has been published yet. The module installs from source, with access to the Dolibarr server files.
 
-1. Download this repository and copy its [`facturxverify`](facturxverify/) folder into Dolibarr's `htdocs/custom/`.
+1. Download this repository (**Code** button, then **Download ZIP**) and unzip it. Copy only its
+   [`facturxverify`](facturxverify/) folder into Dolibarr's `htdocs/custom/`, not the whole `dolibarr-verifier-main` folder.
 2. Check that `htdocs/custom/facturxverify/tab.php` exists.
 3. Enable **E-invoice check (FacturX API)** in the module list.
 4. Open its setup and paste your key:
