@@ -26,7 +26,12 @@ require_once DOL_DOCUMENT_ROOT.'/compta/facture/class/facture.class.php';
 global $db, $conf, $user, $langs, $mysoc;
 $user = new User($db);
 $user->fetch(0, 'admin');
-$user->loadRights();
+// loadRights() replaced getrights() after Dolibarr 18.
+if (method_exists($user, 'loadRights')) {
+	$user->loadRights();
+} else {
+	$user->getrights();
+}
 if (empty($langs)) {
 	$langs = new Translate('', $conf);
 }

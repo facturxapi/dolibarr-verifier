@@ -35,10 +35,12 @@ affichés sont des exemples de démonstration, pas le résultat d'un vrai contr�
 
 ## Installation
 
-1. Téléchargez `module_facturxverify-<version>.zip` depuis les
-   [Releases](https://github.com/facturxapi/dolibarr-verifier/releases).
-2. Dolibarr : **Accueil › Configuration › Modules › Déployer un module externe**, puis envoyez le zip.
-   Sinon, décompressez-le dans `htdocs/custom/`.
+Aucun ZIP installable n'est encore publié. Le module s'installe depuis les sources, avec un accès aux fichiers du
+serveur Dolibarr.
+
+1. Téléchargez ce dépôt (bouton **Code**, puis **Download ZIP**) et décompressez-le. Copiez seulement son dossier
+   [`facturxverify`](facturxverify/) dans `htdocs/custom/` de Dolibarr, pas le dossier `dolibarr-verifier-main` entier.
+2. Vérifiez que le fichier `htdocs/custom/facturxverify/tab.php` existe.
 3. Activez **Vérification facture électronique (FacturX API)** dans la liste des modules.
 4. Ouvrez sa configuration et collez votre clé :
    [obtenir une clé gratuite](https://facturxapi.com/api-key?source=dolibarr&utm_source=dolibarr&utm_medium=github&utm_campaign=connectors-b)
@@ -108,10 +110,11 @@ are demonstration samples, not the result of a real check.</sub>
 
 ## Install
 
-1. Download `module_facturxverify-<version>.zip` from
-   [Releases](https://github.com/facturxapi/dolibarr-verifier/releases).
-2. Dolibarr: **Home › Setup › Modules › Deploy an external module**, then upload the zip. Or unzip it into
-   `htdocs/custom/`.
+No installable ZIP has been published yet. The module installs from source, with access to the Dolibarr server files.
+
+1. Download this repository (**Code** button, then **Download ZIP**) and unzip it. Copy only its
+   [`facturxverify`](facturxverify/) folder into Dolibarr's `htdocs/custom/`, not the whole `dolibarr-verifier-main` folder.
+2. Check that `htdocs/custom/facturxverify/tab.php` exists.
 3. Enable **E-invoice check (FacturX API)** in the module list.
 4. Open its setup and paste your key:
    [get a free key](https://facturxapi.com/api-key?source=dolibarr&utm_source=dolibarr&utm_medium=github&utm_campaign=connectors-b)
